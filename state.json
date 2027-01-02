@@ -1,5 +1,6 @@
 {
   "_vol_extrema_BTCUSDT": false,
+  "_forming_BTCUSDT": "none",
   "_b_1h_BTCUSDT": false,
   "BTCUSDT": {
     "grade": "none",
@@ -109,6 +110,7 @@
     "st_confluencia": null
   },
   "_vol_extrema_OPUSDT": false,
+  "_forming_OPUSDT": "none",
   "_b_1h_OPUSDT": false,
   "OPUSDT": {
     "grade": "none",
@@ -128,6 +130,7 @@
     "st_confluencia": null
   },
   "_vol_extrema_RENDERUSDT": false,
+  "_forming_RENDERUSDT": "short",
   "_b_1h_RENDERUSDT": false,
   "RENDERUSDT": {
     "grade": "none",
@@ -147,6 +150,7 @@
     "st_confluencia": "bear"
   },
   "_vol_extrema_WLDUSDT": false,
+  "_forming_WLDUSDT": "none",
   "_b_1h_WLDUSDT": false,
   "WLDUSDT": {
     "grade": "none",
@@ -156,6 +160,7 @@
     "st_confluencia": "bear"
   },
   "_vol_extrema_TIAUSDT": false,
+  "_forming_TIAUSDT": "none",
   "_b_1h_TIAUSDT": false,
   "TIAUSDT": {
     "grade": "none",
@@ -184,5 +189,7 @@
     "st_direction": "bear",
     "st_confluencia": "bear"
   },
-  "_consecutive_expired": 0
+  "_consecutive_expired": 0,
+  "_circuit_breaker_sent": false,
+  "_circuit_breaker_date": "2027-01-02"
 }
